@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "jsbarcode": "^3.11.6",
-    "next": "15.1.0",
+    "next": "15.1.11",
     "openai": "^4.77.0",
     "qrcode": "^1.5.4",
     "react": "^19.0.0",
